@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       opensheetmusicdisplay:
-        specifier: ^2.3.0
-        version: 2.3.0
+        specifier: ^3.0.0
+        version: 3.0.0
 
 packages:
 
@@ -35,12 +35,8 @@ packages:
   lie@3.3.0:
     resolution: {integrity: sha512-UaiMJzeWRlEujzAuw5LokY1L5ecNQYZKfmyZ9L7wDHb/p5etKaxXhohBcrw0EYby+G/NA52vRSN4N39dxHAIwQ==}
 
-  loglevel@1.9.2:
-    resolution: {integrity: sha512-HgMmCqIJSAKqo68l0rS2AanEWfkxaZ5wNiEFb5ggm08lDs9Xl2KxBlX3PTcaD2chBM1gXAYf491/M2Rv8Jwayg==}
-    engines: {node: '>= 0.6.0'}
-
-  opensheetmusicdisplay@2.3.0:
-    resolution: {integrity: sha512-3f6PgInIo16mEdyHKe5t5pa0DbVD82sVl5Ca1mETyYc1TI5g7u//pP4EkzkVXz8S7iuoErPsnowXxY7uLdU4zw==}
+  opensheetmusicdisplay@3.0.0:
+    resolution: {integrity: sha512-aGQUsU2MGEXySz26DlWqAM11U7qdzp8aAZDRt5PJ9LI/793jb81ZPRNDmrybwECYfRnjE7s/I7HqsW4WjbhkBg==}
 
   pako@1.0.11:
     resolution: {integrity: sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==}
@@ -66,9 +62,6 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  vexflow@1.2.93:
-    resolution: {integrity: sha512-LwHQDCc257Lwju35BhyZuPYcVWu0hIUqEdM7j9+B+bq91bSelssnAG5JR8odTUtgGuwwvGwLhXw37wtmHNCS6Q==}
-
 snapshots:
 
   '@types/vexflow@1.2.42': {}
@@ -92,15 +85,11 @@ snapshots:
     dependencies:
       immediate: 3.0.6
 
-  loglevel@1.9.2: {}
-
-  opensheetmusicdisplay@2.3.0:
+  opensheetmusicdisplay@3.0.0:
     dependencies:
       '@types/vexflow': 1.2.42
       jszip: 3.10.2
-      loglevel: 1.9.2
       typescript-collections: 1.3.3
-      vexflow: 1.2.93
 
   pako@1.0.11: {}
 
@@ -127,5 +116,3 @@ snapshots:
   typescript-collections@1.3.3: {}
 
   util-deprecate@1.0.2: {}
-
-  vexflow@1.2.93: {}
