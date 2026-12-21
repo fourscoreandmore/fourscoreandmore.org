@@ -6,5 +6,32 @@
     "status": "active",
     "desc": "Open-source optical music recognition.",
     "access": "open"
+  },
+  {
+    "id": "muscima-pp",
+    "name": "MUSCIMA++",
+    "url": "https://github.com/OMR-Research/muscima-pp",
+    "status": "active",
+    "desc": "Symbol positions and relationships for 140 handwritten pages. The underlying CVC-MUSCIMA images are distributed separately.",
+    "access": "borderline",
+    "access_note": "annotations under CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "olimpic",
+    "name": "OLiMPiC",
+    "url": "https://github.com/ufal/olimpic-icdar24",
+    "status": "active",
+    "desc": "Scanned and synthetic piano systems from OpenScore Lieder, paired with linearised MusicXML for end-to-end recognition.",
+    "access": "open",
+    "license": "CC BY-SA"
+  },
+  {
+    "id": "sheet-music-scanner-benchmark",
+    "name": "Sheet music scanner benchmark",
+    "url": "https://github.com/nmharmon8/sheet-music-scanner-benchmark",
+    "status": "active",
+    "desc": "Ten pieces in 17 scored inputs, including scans and simulated phone photos. Includes MusicXML reference scores and a bar-by-bar scorer.",
+    "access": "borderline",
+    "access_note": "reference scores from PlayableNotes under CC BY 4.0, MIT scripts, third-party exports outside those licences"
   }
 ]
